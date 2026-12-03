@@ -451,7 +451,7 @@ var APP_DATA = {
     },
     {
       "id": "10-",
-      "name": "蔥油誁",
+      "name": "蔥油餅",
       "levels": [
         {
           "tileSize": 256,
